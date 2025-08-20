@@ -195,6 +195,14 @@ PRODUCT_PACKAGES += \
 endif
 
 PRODUCT_PACKAGES += \
+    Launcher3QuickStep \
+    TrebuchetQuickStep
+    
+
+PRODUCT_DEXPREOPT_SPEED_APPS += \
+    Launcher3QuickStep
+
+PRODUCT_PACKAGES += \
     LineageSettingsProvider
 
 PRODUCT_COPY_FILES += \
